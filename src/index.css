@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", sans-serif;
+  --font-outfit: "Outfit", sans-serif;
+  --font-serif: "Old Standard TT", serif;
+
+  --color-yellow: #e6ff6a;
+  --color-pink: #f2b2d7;
+  --color-blue: #59baff;
+  --color-purple: #a77bff;
+  --color-red: #ff6a6a;
+  --color-orange: #ffbc01;
+  --color-green: #4ef369;
+  --color-dark-1: #09090a;
+  --color-dark-2: #171719;
+  --color-light-1: #fffefe;
+  --color-light-2: #fffaf7;
+}
