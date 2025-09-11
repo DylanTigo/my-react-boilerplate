@@ -12,8 +12,17 @@
   --color-red: #ff6a6a;
   --color-orange: #ffbc01;
   --color-green: #4ef369;
-  --color-dark-1: #09090a;
-  --color-dark-2: #171719;
-  --color-light-1: #fffefe;
-  --color-light-2: #fffaf7;
+
+  --color-black-light: #1a1a1a;
+  --color-black: #0d0d0d;
+  --color-black-dark: #000000;
+
+  --color-white-light: #f1f1f1;
+  --color-white: #e6e6e6;
+  --color-white-dark: #cccccc;
+
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.75rem;
 }
